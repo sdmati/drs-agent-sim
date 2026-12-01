@@ -22,10 +22,10 @@ sourceSets.main.resources.srcDirs += [ rootProject.file('assets').path ]
 application.mainClass = 'pl.butelkomat.simulation.lwjgl3.Lwjgl3Launcher'
 application.applicationName = appName
 eclipse.project.name = appName + '-lwjgl3'
-java.sourceCompatibility = 26
-java.targetCompatibility = 26
+java.sourceCompatibility = JavaVersion.VERSION_21
+java.targetCompatibility = JavaVersion.VERSION_21
 if (JavaVersion.current().isJava9Compatible()) {
-        compileJava.options.release.set(26)
+  compileJava.options.release.set(21)
 }
 
 dependencies {
@@ -86,7 +86,7 @@ jar {
 // The file size for a Mac-only JAR is about 7MB smaller than a cross-platform JAR.
 tasks.register("jarMac") {
   dependsOn("jar")
-  group("build")
+  group = "build"
   jar.archiveFileName.set("${appName}-${projectVersion}-mac.jar")
   jar.exclude("windows/x86/**", "windows/x64/**", "linux/arm32/**", "linux/arm64/**", "linux/x64/**", "**/*.dll", "**/*.so",
     'META-INF/INDEX.LIST', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA')
@@ -100,7 +100,7 @@ tasks.register("jarMac") {
 // The file size for a Linux-only JAR is about 5MB smaller than a cross-platform JAR.
 tasks.register("jarLinux") {
   dependsOn("jar")
-  group("build")
+  group = "build"
   jar.archiveFileName.set("${appName}-${projectVersion}-linux.jar")
   jar.exclude("windows/x86/**", "windows/x64/**", "macos/arm64/**", "macos/x64/**", "**/*.dll", "**/*.dylib",
     'META-INF/INDEX.LIST', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA')
@@ -114,7 +114,7 @@ tasks.register("jarLinux") {
 // The file size for a Windows-only JAR is about 6MB smaller than a cross-platform JAR.
 tasks.register("jarWin") {
   dependsOn("jar")
-  group("build")
+  group = "build"
   jar.archiveFileName.set("${appName}-${projectVersion}-win.jar")
   jar.exclude("macos/arm64/**", "macos/x64/**", "linux/arm32/**", "linux/arm64/**", "linux/x64/**", "**/*.dylib", "**/*.so",
     'META-INF/INDEX.LIST', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA')

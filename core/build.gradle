@@ -1,4 +1,6 @@
 [compileJava, compileTestJava]*.options*.encoding = 'UTF-8'
+compileJava.options.release.set(21)
+compileTestJava.options.release.set(21)
 eclipse.project.name = appName + '-core'
 
 dependencies {
@@ -11,6 +13,7 @@ dependencies {
 
   testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
   testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+  testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.0'
 }
 
 jar {
@@ -19,4 +22,7 @@ jar {
 
 test {
   useJUnitPlatform()
+  testLogging {
+    events "passed", "skipped", "failed"
+  }
 }

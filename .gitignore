@@ -1,0 +1,21 @@
+# Gradle & build outputs
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+out/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.classpath
+.project
+.settings/
+
+# OS & runtime artifacts
+.DS_Store
+Thumbs.db
+hs_err_pid*
+simulation_stats*.csv

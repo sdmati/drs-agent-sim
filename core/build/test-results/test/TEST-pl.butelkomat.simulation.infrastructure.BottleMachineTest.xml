@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="pl.butelkomat.simulation.infrastructure.BottleMachineTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-06-16T18:40:25.031Z" hostname="WIKTOR-WIN" time="0.02">
-  <properties/>
-  <testcase name="shouldAcceptRefundable()" classname="pl.butelkomat.simulation.infrastructure.BottleMachineTest" time="0.011"/>
-  <testcase name="shouldRejectNonRefundable()" classname="pl.butelkomat.simulation.infrastructure.BottleMachineTest" time="0.001"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

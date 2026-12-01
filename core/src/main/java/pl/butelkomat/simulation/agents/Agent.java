@@ -8,7 +8,6 @@ import pl.butelkomat.simulation.world.Position;
 import pl.butelkomat.simulation.world.WorldMap;
 import pl.butelkomat.simulation.world.ElementType;
 
-import java.lang.classfile.TypeAnnotation;
 import java.util.ArrayList;
 import java.util.List;
 
